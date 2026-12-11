@@ -1,0 +1,40 @@
+{
+  "schema": "agora-public-preparation-v1",
+  "status": "DRAFT_NOT_SUBMITTED",
+  "target": "Shiptavio",
+  "platforms": [
+    "ios"
+  ],
+  "appName": "Agora",
+  "slug": "agora-chat",
+  "framework": "Flutter",
+  "madeForKids": false,
+  "privacyPolicyUrl": "https://agorachat.online/privacy",
+  "termsUrl": "https://agorachat.online/terms",
+  "supportUrl": "https://agorachat.online/support",
+  "supportEmail": null,
+  "categoryCandidate": "Social Networking",
+  "baseline": {
+    "commit": "3b8b65be4a9c258605bda9db82d7cfb84e75b3db",
+    "zipBlob": "b13962356503fc2263d38e076e426299a5c132b4",
+    "version": "2.1.68",
+    "build": 69,
+    "bundleId": "dev.agora.agoraApp",
+    "deviceFamilies": [
+      1,
+      2
+    ]
+  },
+  "targetVersion": "2.1.70",
+  "finalBuildNumber": null,
+  "usesEncryption": true,
+  "nonExemptEncryption": null,
+  "contentRights": null,
+  "privacyAnswers": null,
+  "ageRating": null,
+  "publisherEligibility": null,
+  "reviewCredentials": "PRIVATE_CHANNEL_ONLY",
+  "financialLicensing": "DEFERRED",
+  "financialFunctionalityInFinalBuild": null,
+  "sourceLatestUploaded": false
+}
