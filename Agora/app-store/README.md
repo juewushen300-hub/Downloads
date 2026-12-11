@@ -10,6 +10,11 @@ Updated 2026-12-11. Target: Apple App Store via Shiptavio; Android not in this s
 - [06 Source handoff and completion register](06-source-handoff.md)
 - [Machine-readable submission draft](submission-draft.json)
 
+- [07 Five-step submission handoff](07-shiptavio-five-step-handoff.md)
+- [08 Source evidence and actual release deltas](08-source-evidence-and-release-deltas.md)
+- [09 Private review and rights templates](09-rights-and-review-private-handoff-template.md)
+- [Local inventory and asset extraction tool](tools/README.md)
+
 ## Evidence boundary
 GitHub archive inspected at commit 3b8b65be4a9c258605bda9db82d7cfb84e75b3db, blob b13962356503fc2263d38e076e426299a5c132b4; 23,177,038 bytes, 1,136 ZIP directory entries. Actual baseline is 2.1.68+69. The owner reports a newer local 2.1.70 unsigned IPA, iOS guide and four new documents; local directory and IPA size were inspected in a previous session, but latest bytes are not currently accessible. Do not infer that latest build includes the same behavior, dependencies or permission declarations. No actual iOS compile, launch, signing or submission was performed.
 
@@ -25,4 +30,4 @@ The owner deferred financial licensing work. This does NOT establish that financ
 - https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications
 - https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions
 
-Shiptavio public search excerpts indicate a managed publishing service and free apps without in-app purchases; the authenticated dashboard and complete public policy pages could not be opened in this session. The exact form order and full eligibility criteria must be checked against the live dashboard/publisher. Website content also remains unverified.
+2026-12-11 continuation: public Shiptavio submission guide and prohibited-apps policy were retrieved successfully. The authenticated dashboard remains inaccessible. The public guide confirms iOS source-only handoff, publisher signing and prohibited cryptocurrency/financial and paid app categories. See 07–08 for actual source deltas and handoff. The Agora policy and support website contents remain unverified.
