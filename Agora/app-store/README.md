@@ -2,6 +2,7 @@
 Updated 2026-12-11. Target: Apple App Store via Shiptavio; Android not in this submission. Status: PREPARATION / NOT SUBMITTED / NOT APPROVED.
 
 ## Files
+- [10 Minimum submission route — 必须项与可省略项](10-minimum-submission.md)
 - [01 Application information and English listing](01-app-info-and-listing.md)
 - [02 Build and asset evidence](02-build-and-assets.md)
 - [03 Encryption technical statement](03-encryption.md)
