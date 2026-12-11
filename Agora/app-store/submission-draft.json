@@ -36,5 +36,20 @@
   "reviewCredentials": "PRIVATE_CHANNEL_ONLY",
   "financialLicensing": "DEFERRED",
   "financialFunctionalityInFinalBuild": null,
-  "sourceLatestUploaded": false
+  "sourceLatestUploaded": false,
+  "sourceHandoff": "FINAL_FLUTTER_PROJECT_ZIP_OR_DIRECT_PROJECT_REPO",
+  "sourceZipMaxMB": 200,
+  "ipaAcceptedByShiptavio": false,
+  "appleBuildSDKMinimum": "iOS 26 SDK / Xcode 26 or later",
+  "baselineRootPodfilePresent": false,
+  "baselineRootLicensePresent": false,
+  "baselineAppPrivacyManifestPresent": false,
+  "baselineWalletLoginPresent": true,
+  "baselineIphoneScreenshotCount": 5,
+  "baselineIpadScreenshotsVerified": false,
+  "websiteContentVerified": false,
+  "shiptavioPublicGuideVerified": "2026-12-11",
+  "latestSourceBytesAvailable": false,
+  "appStoreHistory": "NO_MATCH_FOUND_NOT_PROOF_OF_FIRST_RELEASE",
+  "submissionAllowed": false
 }

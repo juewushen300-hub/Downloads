@@ -34,6 +34,8 @@ def main():
     ap.add_argument("--extract-assets", type=Path, help="New local directory; never uploads")
     args = ap.parse_args()
     source = args.source.resolve()
+    if not source.exists():
+        raise SystemExit("Source does not exist")
     archive = None
     if source.is_file():
         archive = zipfile.ZipFile(source)
@@ -49,6 +51,8 @@ def main():
             raise SystemExit("Archive expands beyond local safety limit")
         roots = [n[:-len("pubspec.yaml")] for n in names if n.endswith("pubspec.yaml")]
         roots = [r for r in roots if r+"lib/main.dart" in names and r+"ios/Runner/Info.plist" in names]
+        # Ignore nested vendor/example apps; keep only outermost Flutter roots.
+        roots = [r for r in roots if not any(other != r and r.startswith(other) for other in roots)]
         if len(roots) != 1:
             raise SystemExit("Expected exactly one Flutter iOS project root")
         root = roots[0]

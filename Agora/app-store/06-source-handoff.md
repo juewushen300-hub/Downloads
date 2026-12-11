@@ -30,3 +30,6 @@ Before any public upload check credentials, private keys, real user data, signin
  
 ## Remaining external dependencies
 Latest local bytes are unavailable while the workstation is offline. The GitHub connector decoded the existing public ZIP, not the newer local source. Complete the final code/SDK/asset and website checks on that version. Publisher eligibility, actual rights, contact details, review account and secure access must come from authorized parties. The authenticated five-step form was not accessible. Use the live dashboard to map final fields; never assume the provisional JSON is an accepted API payload.
+
+## 2026-12-11 continuation — actual main evidence
+Public publisher guide and prohibited policy are now verified (see 07–08). Search for historical app by exact bundle identifier and website did not establish a matching store record; first-release status remains unknown. The newer source and IPA remain absent from Downloads main and Releases, and the two other located Agora repositories are empty. The legacy ZIP was re-read; no root Podfile or root license located. This is a specific source delta, not a signed build result. A local inventory/extraction utility is available in tools/. Do not treat a completed document as a completed product.
